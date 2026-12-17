@@ -96,7 +96,7 @@ export const TIMELINE_CHAPTERS = [
     sticker: '🎂',
     tapeColor: 'butter',
     scene: 'anniversaryCake',
-    photoUrl: '',
+    photoUrl: '/photos/anniv.jpeg',
   },
 ];
 
@@ -344,7 +344,7 @@ export const GALLERY_PHOTOS = [
     caption: 'Setelah masuk ke tahun ke2 kita jadian, semoga semakin baik dan dijauhkan dari hal hal yang buruk.',
     backNote: 'Satu tahun sudah kita lewati dengan banyak cerita. Di dalam cerita tersebut ada baik ada buruknya sayang, semoga yang kurang baik yang kita hadapi sebelumnya bisa menjadi yang lebih baik di tahun ke-2 ini sayang.',
     scene: 'anniversaryCake',
-    photoUrl: '',
+    photoUrl: '/photos/anniv.jpeg',
     tilt: 2.8,
     tapeColor: 'sage',
     sticker: '🥳',
